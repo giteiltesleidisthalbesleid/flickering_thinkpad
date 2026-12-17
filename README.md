@@ -13,5 +13,5 @@ Kleine Bash-Skripte für ThinkPads unter Linux, um Tastaturbeleuchtung (`tpacpi:
 
 ## Enthaltene Skripte
 
-- `thinkpad_blink.sh` – Lichtmuster (`ok`, `error` inkl. synchronem Display-Flackern, Standard-Alarm)
+- `thinkpad_blink.sh` – Lichtmuster (Flackern und Phase wieder finden)
 - `lid_watcher.sh` – Lauscht passiv über `upower` auf das Aufklappen des Deckels (0 % CPU-Last)
